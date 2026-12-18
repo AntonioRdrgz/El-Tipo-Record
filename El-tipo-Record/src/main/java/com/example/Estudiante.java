@@ -29,7 +29,7 @@ public record Estudiante(
 		int totalAsignaturas,
 		LocalDate fechaAlta,
 		LocalDate fechaNacimiento,
-		facultad facultad,
+		Facultad facultad,
 		BigDecimal beca
 		) {
 
